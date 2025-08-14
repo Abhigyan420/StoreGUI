@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Retailer
+comment1.params=storeId\ storeName\ location\ openingHour\ totalSales\ VATinclusivePrice\ loyaltyPoints\ isPaymentOnline
+comment1.target=Retailer(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ double,\ double,\ int,\ boolean)
+comment2.params=
+comment2.target=double\ getVATinclusivePrice()
+comment3.params=
+comment3.target=int\ getLoyaltyPoints()
+comment4.params=
+comment4.target=boolean\ isPaymentOnline()
+comment5.params=
+comment5.target=java.lang.String\ toString()
+numComments=6
