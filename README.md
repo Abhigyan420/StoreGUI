@@ -1,0 +1,2 @@
+# StoreGUI
+Store Management System
